@@ -1,0 +1,9 @@
+sentence-transformers
+langchain-nvidia-ai-endpoints
+langchain-core
+langchain-community
+python-dotenv
+faiss-cpu
+streamlit
+pypdf
+langchain
